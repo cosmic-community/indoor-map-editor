@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0.0",
+  "categories": [
+    {
+      "key": "store",
+      "title": "Магазин"
+    },
+    {
+      "key": "wc",
+      "title": "Туалет"
+    },
+    {
+      "key": "stairs",
+      "title": "Лестница"
+    },
+    {
+      "key": "elevator",
+      "title": "Лифт"
+    },
+    {
+      "key": "exit",
+      "title": "Выход"
+    },
+    {
+      "key": "cafe",
+      "title": "Кафе"
+    },
+    {
+      "key": "restaurant",
+      "title": "Ресторан"
+    }
+  ],
+  "pois": [
+    {
+      "poiId": "p_21",
+      "floorId": "F1",
+      "title": "Кофейня «Боб»",
+      "description": "Эспрессо, десерты, капучино",
+      "categoryKey": "cafe",
+      "phones": [
+        "+7 999 123-45-67",
+        "+7 999 222-33-11"
+      ],
+      "website": "https://coffee.example",
+      "hours": {
+        "mon": [
+          {
+            "open": "08:00",
+            "close": "20:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "08:00",
+            "close": "20:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "08:00",
+            "close": "20:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "08:00",
+            "close": "20:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "sun": []
+      },
+      "tags": [
+        "кофе",
+        "десерты",
+        "завтрак"
+      ]
+    },
+    {
+      "poiId": "p_22",
+      "floorId": "F2",
+      "title": "Ресторан «Панорама»",
+      "description": "Панорамный ресторан с видом на город",
+      "categoryKey": "restaurant",
+      "phones": [
+        "+7 999 555-66-77"
+      ],
+      "website": "https://panorama.example",
+      "hours": {
+        "mon": [
+          {
+            "open": "11:00",
+            "close": "23:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "11:00",
+            "close": "23:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "11:00",
+            "close": "23:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "11:00",
+            "close": "23:00"
+          }
+        ],
+        "fri": [
+          {
+            "open": "11:00",
+            "close": "01:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "11:00",
+            "close": "01:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "11:00",
+            "close": "23:00"
+          }
+        ]
+      },
+      "tags": [
+        "ресторан",
+        "панорама",
+        "вид"
+      ]
+    }
+  ]
+}

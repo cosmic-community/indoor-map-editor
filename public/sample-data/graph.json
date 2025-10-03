@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "nodes": [
+    {
+      "nodeId": "n_100",
+      "floorId": "F1",
+      "x": 1250,
+      "y": 480,
+      "type": "waypoint"
+    },
+    {
+      "nodeId": "n_101",
+      "floorId": "F1",
+      "x": 1320,
+      "y": 480,
+      "type": "poi",
+      "poiId": "p_21"
+    },
+    {
+      "nodeId": "n_102",
+      "floorId": "F1",
+      "x": 1500,
+      "y": 600,
+      "type": "waypoint"
+    },
+    {
+      "nodeId": "n_stair_F1",
+      "floorId": "F1",
+      "x": 400,
+      "y": 900,
+      "type": "connector",
+      "connectorType": "stairs",
+      "connectorGroupId": "stair_A"
+    },
+    {
+      "nodeId": "n_stair_F2",
+      "floorId": "F2",
+      "x": 420,
+      "y": 920,
+      "type": "connector",
+      "connectorType": "stairs",
+      "connectorGroupId": "stair_A"
+    },
+    {
+      "nodeId": "n_200",
+      "floorId": "F2",
+      "x": 1300,
+      "y": 500,
+      "type": "waypoint"
+    },
+    {
+      "nodeId": "n_201",
+      "floorId": "F2",
+      "x": 1400,
+      "y": 500,
+      "type": "poi",
+      "poiId": "p_22"
+    }
+  ],
+  "edges": [
+    {
+      "edgeId": "e_1",
+      "a": "n_100",
+      "b": "n_101",
+      "enabled": true,
+      "weight": {
+        "distance": 70,
+        "time": 8
+      },
+      "access": {
+        "wheelchair": true
+      }
+    },
+    {
+      "edgeId": "e_2",
+      "a": "n_101",
+      "b": "n_102",
+      "enabled": true,
+      "weight": {
+        "distance": 200,
+        "time": 24
+      },
+      "access": {
+        "wheelchair": true
+      }
+    },
+    {
+      "edgeId": "e_3",
+      "a": "n_100",
+      "b": "n_stair_F1",
+      "enabled": false,
+      "reason": "ремонт"
+    },
+    {
+      "edgeId": "e_4",
+      "a": "n_stair_F1",
+      "b": "n_stair_F2",
+      "enabled": true,
+      "interFloor": true,
+      "connectorGroupId": "stair_A",
+      "weight": {
+        "time": 25,
+        "stairPenalty": 15
+      }
+    },
+    {
+      "edgeId": "e_5",
+      "a": "n_stair_F2",
+      "b": "n_200",
+      "enabled": true,
+      "weight": {
+        "distance": 150,
+        "time": 18
+      }
+    },
+    {
+      "edgeId": "e_6",
+      "a": "n_200",
+      "b": "n_201",
+      "enabled": true,
+      "weight": {
+        "distance": 100,
+        "time": 12
+      },
+      "access": {
+        "wheelchair": true
+      }
+    }
+  ],
+  "routingDefaults": {
+    "undirected": true,
+    "preferAccessible": false
+  }
+}

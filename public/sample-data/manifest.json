@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "buildingId": "bldg_001",
+  "name": "ТЦ «Вектор»",
+  "floors": [
+    {
+      "floorId": "F1",
+      "name": "Этаж 1",
+      "svgPath": "floors/floor-1.svg",
+      "width": 3000,
+      "height": 2000
+    },
+    {
+      "floorId": "F2",
+      "name": "Этаж 2",
+      "svgPath": "floors/floor-2.svg",
+      "width": 3000,
+      "height": 2000
+    }
+  ],
+  "pixelToMeter": 0.0025
+}

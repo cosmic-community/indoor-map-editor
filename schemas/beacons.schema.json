@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://indoormap.example.com/schemas/beacons.json",
+  "title": "BLE Beacons",
+  "description": "Beacon placement data for indoor positioning",
+  "type": "object",
+  "required": ["schemaVersion", "beacons"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "beacons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/beacon"
+      }
+    }
+  },
+  "definitions": {
+    "beacon": {
+      "type": "object",
+      "required": ["beaconId", "floorId", "x", "y", "ibeacon"],
+      "properties": {
+        "beaconId": {
+          "type": "string"
+        },
+        "floorId": {
+          "type": "string"
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "ibeacon": {
+          "type": "object",
+          "required": ["uuid", "major", "minor", "txPower"],
+          "properties": {
+            "uuid": {
+              "type": "string",
+              "pattern": "^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$"
+            },
+            "major": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 65535
+            },
+            "minor": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 65535
+            },
+            "txPower": {
+              "type": "integer",
+              "description": "Transmit power in dBm"
+            }
+          }
+        },
+        "mac": {
+          "type": "string",
+          "pattern": "^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

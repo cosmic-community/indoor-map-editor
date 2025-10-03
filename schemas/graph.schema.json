@@ -1,0 +1,126 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://indoormap.example.com/schemas/graph.json",
+  "title": "Navigation Graph",
+  "description": "Graph data for indoor navigation with nodes and edges",
+  "type": "object",
+  "required": ["schemaVersion", "nodes", "edges", "routingDefaults"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/node"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/edge"
+      }
+    },
+    "routingDefaults": {
+      "type": "object",
+      "properties": {
+        "undirected": {
+          "type": "boolean"
+        },
+        "preferAccessible": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "node": {
+      "type": "object",
+      "required": ["nodeId", "floorId", "x", "y", "type"],
+      "properties": {
+        "nodeId": {
+          "type": "string"
+        },
+        "floorId": {
+          "type": "string"
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["waypoint", "poi", "connector"]
+        },
+        "poiId": {
+          "type": "string"
+        },
+        "connectorType": {
+          "type": "string",
+          "enum": ["stairs", "elevator", "escalator"]
+        },
+        "connectorGroupId": {
+          "type": "string"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": ["edgeId", "a", "b", "enabled"],
+      "properties": {
+        "edgeId": {
+          "type": "string"
+        },
+        "a": {
+          "type": "string"
+        },
+        "b": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "interFloor": {
+          "type": "boolean"
+        },
+        "connectorGroupId": {
+          "type": "string"
+        },
+        "weight": {
+          "type": "object",
+          "properties": {
+            "distance": {
+              "type": "number"
+            },
+            "time": {
+              "type": "number"
+            },
+            "stairPenalty": {
+              "type": "number"
+            },
+            "elevatorWait": {
+              "type": "number"
+            }
+          }
+        },
+        "access": {
+          "type": "object",
+          "properties": {
+            "wheelchair": {
+              "type": "boolean"
+            },
+            "stroller": {
+              "type": "boolean"
+            }
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

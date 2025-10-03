@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "beacons": [
+    {
+      "beaconId": "b_001",
+      "floorId": "F1",
+      "x": 850,
+      "y": 620,
+      "ibeacon": {
+        "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+        "major": 1,
+        "minor": 101,
+        "txPower": -59
+      },
+      "notes": "Возле эскалатора"
+    },
+    {
+      "beaconId": "b_002",
+      "floorId": "F1",
+      "x": 1500,
+      "y": 800,
+      "ibeacon": {
+        "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+        "major": 1,
+        "minor": 102,
+        "txPower": -59
+      },
+      "notes": "Центральная зона"
+    },
+    {
+      "beaconId": "b_003",
+      "floorId": "F2",
+      "x": 900,
+      "y": 650,
+      "ibeacon": {
+        "uuid": "E2C56DB5-DFFB-48D2-B060-D0F5A71096E0",
+        "major": 2,
+        "minor": 201,
+        "txPower": -59
+      },
+      "notes": "Рядом с лифтом"
+    }
+  ]
+}
